@@ -1,0 +1,16 @@
+# Arquivos compilados
+bin/
+*.class
+
+# Arquivos do IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
